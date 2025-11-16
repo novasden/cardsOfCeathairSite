@@ -7,7 +7,6 @@
 }
 
 body{
-    overflow: hidden;
     background-color: var(--background-1);
 }
 
@@ -21,7 +20,7 @@ main {
     height: 90vh;
     overflow-x: hidden;
     overflow-y: auto; 
-    margin-top: 4rem;
+    margin-top: 2rem;
 }
 
 *{
@@ -32,6 +31,7 @@ main {
     color: var(--text-1);
     scrollbar-width: thin; 
     scrollbar-color:  var(--text-1) var(--background-1);
+    list-style: none;
 }
 
 
@@ -45,7 +45,14 @@ main {
 
 .page-title{
     text-align: left;
-    margin-left: 1rem ;
+    margin-left: 1rem;
+}
+
+.media-link{
+    width: 50px;
+    height: 50px;
+    justify-self: right;
+    margin: 0.5rem;
 }
 /*page title end*/
 
@@ -76,3 +83,32 @@ main {
     background-color: var(--foreground-1);
 }
 /* nav bar end*/
+
+
+
+/*gallery*/
+.image-gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    justify-items: center;
+    margin-bottom: 5rem;
+    align-items: center;
+}
+
+.gallery-image{ 
+    margin: 1rem;
+    max-width: 300px;
+}
+
+
+
+/* Desktop and up*/
+@media screen and (min-width: 900px) {
+
+    main{
+        
+    padding-left: 8rem;
+    padding-right: 8rem;
+    }
+
+}

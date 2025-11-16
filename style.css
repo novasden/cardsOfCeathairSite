@@ -1,0 +1,78 @@
+:root {
+    --background-1: #1F1F1F;
+    --background-2: #3D3D3C;
+    --foreground-1: black;
+    --text-1: #808080;
+    --text-1-filter: brightness(0) saturate(100%) invert(53%) sepia(0%) saturate(0%) hue-rotate(320deg) brightness(94%) contrast(93%);
+}
+
+body{
+    overflow: hidden;
+    background-color: var(--background-1);
+}
+
+header{
+    height: 10vh;
+    background:none;
+}
+
+main { 
+    overflow: scroll;
+    height: 90vh;
+    overflow-x: hidden;
+    overflow-y: auto; 
+    margin-top: 4rem;
+}
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    color: var(--text-1);
+    scrollbar-width: thin; 
+    scrollbar-color:  var(--text-1) var(--background-1);
+}
+
+
+/* page title start*/
+.page-title-wrapper {
+    background-color: var(--background-2);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.page-title{
+    text-align: left;
+    margin-left: 1rem ;
+}
+/*page title end*/
+
+
+
+/*nav bar start*/
+.nav-bar {
+    display:flex;
+    flex-direction: row;
+    width:90%;
+    justify-content: center;
+    margin: auto;
+    margin-bottom: 1rem;
+}
+
+.nav-bar button {
+    background-color: var(--background-1);
+    border: var(--text-1) solid 1px;
+    border-radius: 5px;
+    justify-content:center;
+    padding: 1rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    font-size: 15px;
+}
+
+.nav-bar button:hover{
+    background-color: var(--foreground-1);
+}
+/* nav bar end*/
